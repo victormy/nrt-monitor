@@ -1,7 +1,9 @@
 # NRT Forest Change Detection — Google Earth Engine Demo
 
 > **Paper:** Operational event-based forest change detection using Sentinel-2 time series  
-> **Authors:** Viktor Myroniuk, Yevheniy Khan, Matthew J. Gregory, Andrii Terentiev, Ihor Mischenko, Oleksandr Lesnik  
+> **Authors:** Viktor Myroniuk, Yevheniy Khan, Matthew J. Gregory, Andrii Terentiev, Ihor Mischenko, Oleksandr Lesnik
+> **Journal** European Journal of Remote Sensing
+> **DOI** https://doi.org/10.1080/22797254.2026.2773840
 
 ---
 
